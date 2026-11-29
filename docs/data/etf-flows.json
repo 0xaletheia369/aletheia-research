@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T15:26:11.965Z",
+  "lastUpdated": "2026-11-29T15:28:13.525Z",
   "bitcoin": {
     "headers": [
       "Date",
@@ -21033,17 +21033,6 @@
         "ETF_6": "0.0",
         "ETF_7": "-2.4",
         "Total": "-13.4"
-      },
-      {
-        "Date": "09 Nov 2026",
-        "ETF_1": "-5.9",
-        "ETF_2": "-0.3",
-        "ETF_3": "-0.8",
-        "ETF_4": "0.0",
-        "ETF_5": "-0.7",
-        "ETF_6": "0.0",
-        "ETF_7": "0.0",
-        "Total": "-7.7"
       }
     ]
   },
@@ -21063,6 +21052,6 @@
     "latestDate": "27 Nov 2026",
     "latestFlow": "-0.9",
     "weeklyFlow": "-11.0",
-    "totalRecords": 14
+    "totalRecords": 13
   }
 }
