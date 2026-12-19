@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:25:59.927Z",
+  "lastUpdated": "2026-12-19T11:52:13.683Z",
   "bitcoin": {
     "headers": [
       "Date",
@@ -20,19 +20,19 @@
     "records": [
       {
         "Date": "18 Dec 2026",
-        "IBIT": "-",
-        "FBTC": "-",
-        "BITB": "-",
-        "TBIT": "-",
-        "BTCO": "-",
-        "EZBC": "-",
-        "BRRR": "-",
-        "HODL": "-",
-        "BTCW": "-",
-        "MSBT": "-",
-        "GBTC": "-",
-        "BTC": "-",
-        "Total": "0.0"
+        "IBIT": "18.6",
+        "FBTC": "3.0",
+        "BITB": "0.0",
+        "TBIT": "0.0",
+        "BTCO": "0.0",
+        "EZBC": "0.0",
+        "BRRR": "2.3",
+        "HODL": "1.9",
+        "BTCW": "-13.2",
+        "MSBT": "0.0",
+        "GBTC": "0.0",
+        "BTC": "0.0",
+        "Total": "12.6"
       },
       {
         "Date": "17 Dec 2026",
@@ -12103,18 +12103,18 @@
     "records": [
       {
         "Date": "18 Dec 2026",
-        "ETHA": "-",
-        "ETHB": "-",
-        "FETH": "-",
-        "ETHW": "-",
-        "TETH": "-",
-        "ETHV": "-",
-        "QETH": "-",
-        "EZET": "-",
-        "MSSE": "-",
-        "ETHE": "-",
-        "ETH": "-",
-        "Total": "0.0"
+        "ETHA": "37.9",
+        "ETHB": "0.0",
+        "FETH": "-4.5",
+        "ETHW": "0.0",
+        "TETH": "0.0",
+        "ETHV": "0.0",
+        "QETH": "0.0",
+        "EZET": "0.0",
+        "MSSE": "0.0",
+        "ETHE": "9.6",
+        "ETH": "0.0",
+        "Total": "43.0"
       },
       {
         "Date": "17 Dec 2026",
@@ -21358,13 +21358,13 @@
     "records": [
       {
         "Date": "18 Dec 2026",
-        "ETF_1": "-",
-        "ETF_2": "-",
-        "ETF_3": "-",
-        "ETF_4": "-",
-        "ETF_5": "-",
-        "ETF_6": "-",
-        "ETF_7": "-",
+        "ETF_1": "0.0",
+        "ETF_2": "0.0",
+        "ETF_3": "0.0",
+        "ETF_4": "0.0",
+        "ETF_5": "0.0",
+        "ETF_6": "0.0",
+        "ETF_7": "0.0",
         "Total": "0.0"
       },
       {
@@ -21525,14 +21525,14 @@
   },
   "bitcoinSummary": {
     "latestDate": "18 Dec 2026",
-    "latestFlow": "0.0",
-    "weeklyFlow": "-1153.0",
+    "latestFlow": "12.6",
+    "weeklyFlow": "-1140.4",
     "totalRecords": 754
   },
   "ethereumSummary": {
     "latestDate": "18 Dec 2026",
-    "latestFlow": "0.0",
-    "weeklyFlow": "20.8",
+    "latestFlow": "43.0",
+    "weeklyFlow": "63.8",
     "totalRecords": 616
   },
   "solanaSummary": {
