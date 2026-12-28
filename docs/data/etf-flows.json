@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T13:03:05.543Z",
+  "lastUpdated": "2026-12-28T16:06:39.872Z",
   "bitcoin": {
     "headers": [
       "Date",
@@ -18,6 +18,22 @@
       "Total"
     ],
     "records": [
+      {
+        "Date": "28 Dec 2026",
+        "IBIT": "-",
+        "FBTC": "-",
+        "BITB": "-",
+        "TBIT": "-",
+        "BTCO": "-",
+        "EZBC": "-",
+        "BRRR": "-",
+        "HODL": "-",
+        "BTCW": "-",
+        "MSBT": "-",
+        "GBTC": "-",
+        "BTC": "-",
+        "Total": "0.0"
+      },
       {
         "Date": "24 Dec 2026",
         "IBIT": "135.7",
@@ -12166,6 +12182,21 @@
     ],
     "records": [
       {
+        "Date": "28 Dec 2026",
+        "ETHA": "-",
+        "ETHB": "-",
+        "FETH": "-",
+        "ETHW": "-",
+        "TETH": "-",
+        "ETHV": "-",
+        "QETH": "-",
+        "EZET": "-",
+        "MSSE": "-",
+        "ETHE": "-",
+        "ETH": "-",
+        "Total": "0.0"
+      },
+      {
         "Date": "24 Dec 2026",
         "ETHA": "0.0",
         "ETHB": "0.0",
@@ -21481,6 +21512,17 @@
     ],
     "records": [
       {
+        "Date": "28 Dec 2026",
+        "ETF_1": "-",
+        "ETF_2": "-",
+        "ETF_3": "-",
+        "ETF_4": "-",
+        "ETF_5": "-",
+        "ETF_6": "-",
+        "ETF_7": "-",
+        "Total": "0.0"
+      },
+      {
         "Date": "24 Dec 2026",
         "ETF_1": "0.0",
         "ETF_2": "0.0",
@@ -21611,35 +21653,24 @@
         "ETF_6": "0.0",
         "ETF_7": "0.0",
         "Total": "-9.4"
-      },
-      {
-        "Date": "08 Dec 2026",
-        "ETF_1": "-2.5",
-        "ETF_2": "0.0",
-        "ETF_3": "-9.3",
-        "ETF_4": "0.0",
-        "ETF_5": "0.0",
-        "ETF_6": "0.2",
-        "ETF_7": "-0.4",
-        "Total": "-12.0"
       }
     ]
   },
   "bitcoinSummary": {
-    "latestDate": "24 Dec 2026",
-    "latestFlow": "281.7",
-    "weeklyFlow": "-350.8",
-    "totalRecords": 758
+    "latestDate": "28 Dec 2026",
+    "latestFlow": "0.0",
+    "weeklyFlow": "-69.2",
+    "totalRecords": 759
   },
   "ethereumSummary": {
-    "latestDate": "24 Dec 2026",
-    "latestFlow": "36.4",
-    "weeklyFlow": "97.0",
-    "totalRecords": 620
+    "latestDate": "28 Dec 2026",
+    "latestFlow": "0.0",
+    "weeklyFlow": "109.0",
+    "totalRecords": 621
   },
   "solanaSummary": {
-    "latestDate": "24 Dec 2026",
-    "latestFlow": "4.1",
+    "latestDate": "28 Dec 2026",
+    "latestFlow": "0.0",
     "weeklyFlow": "-2.3",
     "totalRecords": 13
   }
