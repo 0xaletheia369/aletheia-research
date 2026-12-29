@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:06:39.872Z",
+  "lastUpdated": "2026-12-29T14:55:28.876Z",
   "bitcoin": {
     "headers": [
       "Date",
@@ -19,7 +19,7 @@
     ],
     "records": [
       {
-        "Date": "28 Dec 2026",
+        "Date": "29 Dec 2026",
         "IBIT": "-",
         "FBTC": "-",
         "BITB": "-",
@@ -33,6 +33,22 @@
         "GBTC": "-",
         "BTC": "-",
         "Total": "0.0"
+      },
+      {
+        "Date": "28 Dec 2026",
+        "IBIT": "78.1",
+        "FBTC": "67.6",
+        "BITB": "0.0",
+        "TBIT": "0.0",
+        "BTCO": "0.0",
+        "EZBC": "0.0",
+        "BRRR": "0.0",
+        "HODL": "0.0",
+        "BTCW": "0.0",
+        "MSBT": "0.0",
+        "GBTC": "0.0",
+        "BTC": "2.1",
+        "Total": "147.8"
       },
       {
         "Date": "24 Dec 2026",
@@ -12182,7 +12198,7 @@
     ],
     "records": [
       {
-        "Date": "28 Dec 2026",
+        "Date": "29 Dec 2026",
         "ETHA": "-",
         "ETHB": "-",
         "FETH": "-",
@@ -12195,6 +12211,21 @@
         "ETHE": "-",
         "ETH": "-",
         "Total": "0.0"
+      },
+      {
+        "Date": "28 Dec 2026",
+        "ETHA": "0.0",
+        "ETHB": "0.0",
+        "FETH": "0.0",
+        "ETHW": "0.0",
+        "TETH": "0.0",
+        "ETHV": "0.0",
+        "QETH": "0.0",
+        "EZET": "0.0",
+        "MSSE": "0.0",
+        "ETHE": "-9.7",
+        "ETH": "0.0",
+        "Total": "-9.7"
       },
       {
         "Date": "24 Dec 2026",
@@ -21512,7 +21543,7 @@
     ],
     "records": [
       {
-        "Date": "28 Dec 2026",
+        "Date": "29 Dec 2026",
         "ETF_1": "-",
         "ETF_2": "-",
         "ETF_3": "-",
@@ -21520,6 +21551,17 @@
         "ETF_5": "-",
         "ETF_6": "-",
         "ETF_7": "-",
+        "Total": "0.0"
+      },
+      {
+        "Date": "28 Dec 2026",
+        "ETF_1": "0.0",
+        "ETF_2": "0.0",
+        "ETF_3": "0.0",
+        "ETF_4": "0.0",
+        "ETF_5": "0.0",
+        "ETF_6": "0.0",
+        "ETF_7": "0.0",
         "Total": "0.0"
       },
       {
@@ -21642,34 +21684,23 @@
         "ETF_6": "0.0",
         "ETF_7": "3.3",
         "Total": "6.8"
-      },
-      {
-        "Date": "09 Dec 2026",
-        "ETF_1": "-9.4",
-        "ETF_2": "0.0",
-        "ETF_3": "0.0",
-        "ETF_4": "0.0",
-        "ETF_5": "0.0",
-        "ETF_6": "0.0",
-        "ETF_7": "0.0",
-        "Total": "-9.4"
       }
     ]
   },
   "bitcoinSummary": {
-    "latestDate": "28 Dec 2026",
+    "latestDate": "29 Dec 2026",
     "latestFlow": "0.0",
-    "weeklyFlow": "-69.2",
-    "totalRecords": 759
+    "weeklyFlow": "168.0",
+    "totalRecords": 760
   },
   "ethereumSummary": {
-    "latestDate": "28 Dec 2026",
+    "latestDate": "29 Dec 2026",
     "latestFlow": "0.0",
-    "weeklyFlow": "109.0",
-    "totalRecords": 621
+    "weeklyFlow": "50.1",
+    "totalRecords": 622
   },
   "solanaSummary": {
-    "latestDate": "28 Dec 2026",
+    "latestDate": "29 Dec 2026",
     "latestFlow": "0.0",
     "weeklyFlow": "-2.3",
     "totalRecords": 13
